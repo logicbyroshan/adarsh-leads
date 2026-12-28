@@ -1,0 +1,13 @@
+# Raw Trello board export (kept local, excluded from git)
+yYhjwKxh - leads.json
+*-leads.json
+
+# Local duplicate of index.html (kept synced locally)
+for_calling_2027.html
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
